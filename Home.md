@@ -1,2 +1,2 @@
-# Welcome to the Project-16x16 wiki!
- * TODO
+ * **[TODO](https://github.com/Stephcraft/Project-16x16/wiki/TODO)** current progress of the project
+ * **[Detail](https://github.com/Stephcraft/Project-16x16/wiki/Detail)** information on how to contribute
