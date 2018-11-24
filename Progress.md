@@ -1,4 +1,4 @@
-# Completed
+## Completed
 * Physics
 * Player
 * Level Editor
@@ -10,7 +10,7 @@
 * (Part) of projectiles and mirror bloc functionnality
 * (Part) of particle system
 
-# TODO
+## TODO
 * Entities
 * Projectiles
 * Zooming
