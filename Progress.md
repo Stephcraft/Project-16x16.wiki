@@ -15,9 +15,11 @@
 * Projectiles
 * Zooming
 * Multiple layers in editor for : background, middle and front objects
-* Object 'connection', for exemple when projectile touches glass thing, open platforms
 * Story
 * Gameplay
+  * Object 'connection', for exemple when projectile touches glass thing, open platforms
+  * Life system
+  * Boss fights (Art needed also :D)
 * Level design
 * Main menu, game UI, pause Menu...
 
