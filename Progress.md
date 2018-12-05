@@ -21,6 +21,7 @@
   * Life system
   * Boss fights (Art needed also :D)
 * Level design
+* Audio and soundtrack
 * Main menu, game UI, pause Menu...
 
 ## Preview
