@@ -1,2 +1,2 @@
  * **[Progress](https://github.com/Stephcraft/Project-16x16/wiki/Progress)** current progress of the project
- * **[Setup](https://github.com/Stephcraft/Project-16x16/wiki/Setup)** information about the IDE
+ * **[Setup](https://github.com/Stephcraft/Project-16x16/wiki/Setup)** information about the Eclipse IDE
