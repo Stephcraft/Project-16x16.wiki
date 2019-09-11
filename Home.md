@@ -1,2 +1,2 @@
  * **[Progress](https://github.com/Stephcraft/Project-16x16/wiki/Progress)** current progress of the project
- * **[Detail](https://github.com/Stephcraft/Project-16x16/wiki/Detail)** information on how to contribute
+ * **[Setup](https://github.com/Stephcraft/Project-16x16/wiki/Setup)** information about the IDE
