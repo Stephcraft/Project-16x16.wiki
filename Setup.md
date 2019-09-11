@@ -7,18 +7,12 @@ Because it is easier to organize source code files by using packages. The proces
 **What is processing ?**  
 Processing is a simple java library mainly used to create visual art very easily. Here is the [Processing website](https://processing.org)
 
-This wiki page will tell you step by step how to setup the project in eclipse:
-1. Download
-2. Import the project in eclipse
-3. Link the required libraries to the project
-4. JavaFX
-5. Run the project
-
 # Steps
 
 ### 1. Download
-Download the latest version of eclipse here: https://www.eclipse.org/downloads/
-<br><br><br>
+Download the latest version of eclipse here: https://www.eclipse.org/downloads/  
+Download the Java 12 jdk here: https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html  
+Download the javaFX SDK here: https://gluonhq.com/products/javafx/
 
 ### 2. Import the project in eclipse
 Navigate to`File > Open Projects from File System...`
@@ -29,7 +23,6 @@ Click on **Directory...** and select the location of the `Project-16x16/source` 
 Then click on **Finish** to import your project in eclipse
 
 <img src="https://i.imgur.com/yNkAsuk.png" width=600/>
-<br><br><br>
 
 ### 3. Link the required libraries to the project
 Hover over your java project and right click, then navigate to `Build Path > Configure Build Path...`
@@ -55,40 +48,25 @@ Then, add each of the jars by clicking on **Add JARs...**
 Finally, click on **Apply and Close**  
 
 <img src="https://i.imgur.com/pgSFdU5.png" width=600/>
-<br><br><br>
 
 ### 4. JavaFX
+1. Put the downloaded javaFX folder in the same location as your other java installations ("C:\Program Files\Java")
+2. In Eclipse, right click your project and go to properties, and navigate to Java Build Path -> Libraries
+3. Expand Module Path, and expand the JRE System Library
+4. Where it says Native Library, select that and then edit
+5. Choose External Folder, and navigate to where you installed JavaFX, selecting the bin folder within
+6. Apply and close, and you should be set
+<img src="https://i.imgur.com/UoLJNTE.png" width=600/>
 
 ### 5. Run the project
+The main class of the project is `sidescroller/SideScroller.java`.  
+Right click on the file in Package Explorer and navigate to `Run As > Java Application`
 
----
+# Help
 
-The project is usign two libraries :
+#### Manage libraries
+`right click on the project folder > Build Path > Configure Build Path`
 
-* `source/libraries/processing/core.jar`
-* `source/libraries/dm/DM.jar`
-
-css
-
-## Steps
-1. Use the `source` folder as the Java Project in Eclipse, **not** the entire Project16x16 repository
-2. Import the two libraries listed above, check the **Help section** in this wiki if needed
-4. if you have weird errors be sure to clean and refresh, check **Help section**
-3. Run project
-
-## Help
-
-#### Add libraries to eclipse project
-```
-right click on the project folder > Build Path > Add external Archive
-```
-#### Remove libraries 
-```
-right click on the project folder > Build Path > Configure Build Path
-```
-
-#### If you have weird errors try
-```
-Project > Clean...
-right click on the project folder > Refresh
-```
+#### If you have weird errors try these
+`Project > Clean...`  
+`right click on the project folder > Refresh`
