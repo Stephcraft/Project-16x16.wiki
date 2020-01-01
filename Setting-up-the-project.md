@@ -9,6 +9,15 @@ Processing is a simple java library mainly used to create visual art very easily
 
 # Steps
 
+|<a href="#eclipse"><img src="https://user-images.githubusercontent.com/11943860/46922529-b28cdc80-cfe0-11e8-9aec-0091161d3599.png" title="eclipse setup instructions" alt="eclipse" width="100"/></a>|<a href="#intellij"><img src="https://cdn.iconscout.com/icon/free/png-512/intellij-idea-569199.png" title="IntelliJ setup instructions" alt="IntelliJ" width="100"/></a>|
+|:---:|:---:|
+|[Eclipse](#eclipse)|[IntelliJ](#intellij)|
+
+## Eclipse
+todo
+## IntelliJ
+todo
+
 ...Maven setup instructions...
 
 # Help
